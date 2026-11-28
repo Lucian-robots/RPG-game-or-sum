@@ -6,31 +6,34 @@
 https://github.com/user-attachments/assets/019f1a36-c3d3-472f-81db-daff41e18f78
 
 
-### What this is
-This is a game in your terminal and I made it for fun for terra. There is no backstory
+# RPG Game
 
+A Java-based RPG game built as a project for terra.
 
-## How to Run on macOS
+## About
 
-Because macOS blocks unknown scripts by default for security, other Mac users need to give the launcher permission to run the first time they download it. 
+You are in a dungeon and you have to fight things to make it out. Controls are self explanatory in the game. 
 
-Follow these quick steps to launch the game:
+## How to play on macOS
 
-### 1. Download the files in the release
+1. Download and unzip `RPGGame-macOS.zip`.
+2. Keep `Run-RPGGame.command` beside `RPGGame.app`.
+3. Double-click `Run-RPGGame.command` to start the game in Terminal.
+4. Follow the prompts in Terminal.
 
-### 2. Open Terminal in the Game Folder
-1. Open your Mac's **Finder** and navigate to the `src` folder containing the game files.
-2. Right-click (or two-finger tap) the `src` folder.
-3. Select **New Terminal at Folder** (or *Services > New Terminal at Folder*).
+If macOS blocks the launcher the first time, right-click `Run-RPGGame.command`, choose **Open**, then confirm.
 
-### 3. Authorize the Launcher
-Paste the following command into the Terminal window that pops up and press **Enter**:
-```bash
-chmod +x PlayGame.command
-```
-*(You will only ever need to do this step once).*
+JAVA DOES NOT NEED TO BE INSTALLED TO PLAY
 
-### 4. Play the Game!
-You can now close the Terminal. Going forward, simply **double-click `PlayGame.command`** directly inside your Finder to launch the game instantly!
+## Controls
 
+All of the controls are text (except for the maze part, but there are instructions)
 
+## Source code
+
+The Java source files are in `src/`. The game starts from `GameDriver.java`.
+
+## Built with
+
+- Java
+- macOS app packaging with `jpackage`
